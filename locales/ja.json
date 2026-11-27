@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "code": "ja",
+    "name": "Japanese",
+    "nativeName": "日本語",
+    "dir": "ltr",
+    "fontFamily": {
+      "body": "\"Segoe UI Light\", \"Yu Gothic UI\", \"Meiryo\", sans-serif",
+      "bold": "\"Segoe UI Semibold\", \"Yu Gothic UI Semibold\", \"Yu Gothic UI\", \"Meiryo\", sans-serif"
+    }
+  },
+  "ui": {
+    "extensionTitle": "Battery Report 翻訳",
+    "subtitle": "項目名のみ翻訳・値はそのまま保持",
+    "enabledLabel": "翻訳を有効にする",
+    "languageLabel": "翻訳言語",
+    "originalOption": "原文（英語）",
+    "showOriginalTooltipLabel": "ホバーで原文（英語）を表示",
+    "statusActive": "このレポートに翻訳を適用中です",
+    "statusDisabled": "原文（英語）を表示中です",
+    "statusNotReport": "battery-report.html を開いたタブで自動的に翻訳されます",
+    "fileAccessTitle": "ローカルファイルのアクセス許可が必要です",
+    "fileAccessHint": "拡張機能の管理画面で「ファイルの URL へのアクセスを許可する」を有効にしてから、battery-report.html を再読み込みしてください。",
+    "openSettings": "拡張機能の設定を開く"
+  },
+  "report": {
+    "title": "バッテリー レポート",
+    "headings": {
+      "Battery report": "バッテリー レポート",
+      "Installed batteries": "搭載バッテリー",
+      "Recent usage": "最近の使用状況",
+      "Battery usage": "バッテリー使用状況",
+      "Usage history": "使用履歴",
+      "Battery capacity history": "バッテリー容量の履歴",
+      "Battery life estimates": "バッテリー駆動時間の推定"
+    },
+    "explanations": {
+      "Information about each currently installed battery": "現在搭載されている各バッテリーの情報",
+      "History of system usage on AC and battery": "AC 電源およびバッテリーでのシステム使用履歴",
+      "Charge capacity history of the system's batteries": "システム バッテリーの充電容量履歴",
+      "Battery life estimates based on observed drains": "観測された消費に基づくバッテリー駆動時間の推定値",
+      "Current estimate of battery life based on all observed drains since OS install": "OS インストール以降のすべての観測された消費に基づく現在のバッテリー駆動時間推定値",
+      "No batteries are currently installed": "現在インストールされているバッテリーはありません"
+    },
+    "labels": {
+      "COMPUTER NAME": "コンピューター名",
+      "SYSTEM PRODUCT NAME": "システム製品名",
+      "BIOS": "BIOS",
+      "OS BUILD": "OS ビルド",
+      "PLATFORM ROLE": "プラットフォームの役割",
+      "CONNECTED STANDBY": "コネクテッド スタンバイ",
+      "REPORT TIME": "レポート作成日時",
+      "NAME": "名前",
+      "MANUFACTURER": "製造元",
+      "SERIAL NUMBER": "シリアル番号",
+      "CHEMISTRY": "化学組成",
+      "DESIGN CAPACITY": "設計容量",
+      "FULL CHARGE CAPACITY": "フル充電容量",
+      "CYCLE COUNT": "サイクル数"
+    },
+    "headers": {
+      "START TIME": "開始時刻",
+      "STATE": "状態",
+      "SOURCE": "電源",
+      "CAPACITY REMAINING": "バッテリー残量",
+      "DURATION": "継続時間",
+      "ENERGY DRAINED": "消費電力量",
+      "BATTERY DURATION": "バッテリー駆動時間",
+      "AC DURATION": "AC 電源駆動時間",
+      "PERIOD": "期間",
+      "ACTIVE": "アクティブ",
+      "CONNECTED STANDBY": "コネクテッド スタンバイ",
+      "FULL CHARGE CAPACITY": "フル充電容量",
+      "DESIGN CAPACITY": "設計容量",
+      "AT FULL CHARGE": "フル充電時",
+      "AT DESIGN CAPACITY": "設計容量時"
+    },
+    "rowLabels": {
+      "Since OS install": "OS インストール以降"
+    },
+    "patterns": [
+      {
+        "scope": "headers",
+        "match": "^BATTERY\\s+(\\d+)$",
+        "flags": "i",
+        "replace": "バッテリー $1"
+      },
+      {
+        "scope": "explanations",
+        "match": "^Power states over the last (\\d+) days?$",
+        "flags": "i",
+        "replace": "過去 $1 日間の電源状態"
+      },
+      {
+        "scope": "explanations",
+        "match": "^Battery drains over the last (\\d+) days?$",
+        "flags": "i",
+        "replace": "過去 $1 日間のバッテリー消費"
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "_comment": "Copy this file to locales/<code>.json, translate the values (keep keys unchanged), and register it in locales/index.json.",
+  "meta": {
+    "code": "en",
+    "name": "English",
+    "nativeName": "English",
+    "dir": "ltr",
+    "fontFamily": {
+      "body": "\"Segoe UI Light\", sans-serif",
+      "bold": "\"Segoe UI Semibold\", sans-serif"
+    }
+  },
+  "ui": {
+    "extensionTitle": "Battery Report Translator",
+    "subtitle": "Translates labels only, preserving all values",
+    "enabledLabel": "Enable translation",
+    "languageLabel": "Language",
+    "originalOption": "Original (English)",
+    "showOriginalTooltipLabel": "Show original English on hover",
+    "statusActive": "Translation is active on this report",
+    "statusDisabled": "Showing original English report",
+    "statusNotReport": "Open battery-report.html to translate automatically",
+    "fileAccessTitle": "File URL access required",
+    "fileAccessHint": "Enable \"Allow access to file URLs\" in Chrome extension settings, then reload battery-report.html.",
+    "openSettings": "Open Extension Settings"
+  },
+  "report": {
+    "title": "Battery report",
+    "headings": {
+      "Battery report": "Battery report",
+      "Installed batteries": "Installed batteries",
+      "Recent usage": "Recent usage",
+      "Battery usage": "Battery usage",
+      "Usage history": "Usage history",
+      "Battery capacity history": "Battery capacity history",
+      "Battery life estimates": "Battery life estimates"
+    },
+    "explanations": {
+      "Information about each currently installed battery": "Information about each currently installed battery",
+      "History of system usage on AC and battery": "History of system usage on AC and battery",
+      "Charge capacity history of the system's batteries": "Charge capacity history of the system's batteries",
+      "Battery life estimates based on observed drains": "Battery life estimates based on observed drains",
+      "Current estimate of battery life based on all observed drains since OS install": "Current estimate of battery life based on all observed drains since OS install",
+      "No batteries are currently installed": "No batteries are currently installed"
+    },
+    "labels": {
+      "COMPUTER NAME": "COMPUTER NAME",
+      "SYSTEM PRODUCT NAME": "SYSTEM PRODUCT NAME",
+      "BIOS": "BIOS",
+      "OS BUILD": "OS BUILD",
+      "PLATFORM ROLE": "PLATFORM ROLE",
+      "CONNECTED STANDBY": "CONNECTED STANDBY",
+      "REPORT TIME": "REPORT TIME",
+      "NAME": "NAME",
+      "MANUFACTURER": "MANUFACTURER",
+      "SERIAL NUMBER": "SERIAL NUMBER",
+      "CHEMISTRY": "CHEMISTRY",
+      "DESIGN CAPACITY": "DESIGN CAPACITY",
+      "FULL CHARGE CAPACITY": "FULL CHARGE CAPACITY",
+      "CYCLE COUNT": "CYCLE COUNT"
+    },
+    "headers": {
+      "START TIME": "START TIME",
+      "STATE": "STATE",
+      "SOURCE": "SOURCE",
+      "CAPACITY REMAINING": "CAPACITY REMAINING",
+      "DURATION": "DURATION",
+      "ENERGY DRAINED": "ENERGY DRAINED",
+      "BATTERY DURATION": "BATTERY DURATION",
+      "AC DURATION": "AC DURATION",
+      "PERIOD": "PERIOD",
+      "ACTIVE": "ACTIVE",
+      "CONNECTED STANDBY": "CONNECTED STANDBY",
+      "FULL CHARGE CAPACITY": "FULL CHARGE CAPACITY",
+      "DESIGN CAPACITY": "DESIGN CAPACITY",
+      "AT FULL CHARGE": "AT FULL CHARGE",
+      "AT DESIGN CAPACITY": "AT DESIGN CAPACITY"
+    },
+    "rowLabels": {
+      "Since OS install": "Since OS install"
+    },
+    "patterns": [
+      {
+        "scope": "headers",
+        "match": "^BATTERY\\s+(\\d+)$",
+        "flags": "i",
+        "replace": "BATTERY $1"
+      },
+      {
+        "scope": "explanations",
+        "match": "^Power states over the last (\\d+) days?$",
+        "flags": "i",
+        "replace": "Power states over the last $1 days"
+      },
+      {
+        "scope": "explanations",
+        "match": "^Battery drains over the last (\\d+) days?$",
+        "flags": "i",
+        "replace": "Battery drains over the last $1 days"
+      }
+    ]
+  }
+}

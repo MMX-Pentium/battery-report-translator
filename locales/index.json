@@ -1,0 +1,12 @@
+{
+  "defaultLanguage": "ja",
+  "languages": [
+    {
+      "code": "ja",
+      "name": "Japanese",
+      "nativeName": "日本語",
+      "file": "locales/ja.json",
+      "dir": "ltr"
+    }
+  ]
+}

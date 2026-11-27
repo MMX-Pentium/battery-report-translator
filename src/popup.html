@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Battery Report Translator</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <img src="../icons/icon48.png" alt="" class="logo" width="32" height="32" />
+      <div class="header-text">
+        <h1 id="ui-title">Battery Report 翻訳</h1>
+        <p id="ui-subtitle" class="subtitle">項目名のみ翻訳・値はそのまま保持</p>
+      </div>
+    </header>
+
+    <div id="file-access-banner" class="banner banner-warn hidden" role="alert">
+      <div class="banner-title" id="ui-file-access-title">
+        ローカルファイルのアクセス許可が必要です
+      </div>
+      <p class="banner-body" id="ui-file-access-hint">
+        拡張機能の管理画面で「ファイルの URL へのアクセスを許可する」を有効にしてから、battery-report.html を再読み込みしてください。
+      </p>
+      <button type="button" id="open-settings-btn" class="btn-secondary">
+        拡張機能の設定を開く
+      </button>
+    </div>
+
+    <div id="status-bar" class="status-bar" data-state="idle">
+      <span class="status-dot" aria-hidden="true"></span>
+      <span id="ui-status" class="status-text"></span>
+    </div>
+
+    <section class="card">
+      <label class="row toggle-row" for="toggle-enabled">
+        <span id="ui-enabled-label" class="row-label">翻訳を有効にする</span>
+        <span class="switch">
+          <input type="checkbox" id="toggle-enabled" />
+          <span class="slider"></span>
+        </span>
+      </label>
+
+      <div class="divider"></div>
+
+      <div class="row select-row">
+        <label id="ui-language-label" class="row-label" for="select-language">翻訳言語</label>
+        <select id="select-language" class="select"></select>
+      </div>
+
+      <div class="divider"></div>
+
+      <label class="row toggle-row" for="toggle-tooltip">
+        <span id="ui-tooltip-label" class="row-label">ホバーで原文（英語）を表示</span>
+        <span class="switch">
+          <input type="checkbox" id="toggle-tooltip" />
+          <span class="slider"></span>
+        </span>
+      </label>
+    </section>
+  </div>
+
+  <script src="i18n-loader.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

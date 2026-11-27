@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "Battery Report Translator",
+  "version": "1.0.0",
+  "description": "Windows powercfg /batteryreport (battery-report.html) の項目名をレイアウトを崩さずに翻訳する多言語対応拡張機能",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "action": {
+    "default_title": "Battery Report Translator",
+    "default_popup": "src/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "file:///*.html",
+        "file:///*.htm"
+      ],
+      "js": [
+        "src/i18n-loader.js",
+        "src/translator.js",
+        "src/content.js"
+      ],
+      "run_at": "document_end"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "locales/*.json"
+      ],
+      "matches": [
+        "file:///*"
+      ]
+    }
+  ]
+}
